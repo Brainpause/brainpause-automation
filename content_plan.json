@@ -1,0 +1,25 @@
+
+{
+  "channel": "BrainPause Daily",
+  "monthly_targets": {
+    "long_videos": 16,
+    "shorts": 60
+  },
+  "video_style": {
+    "faceless": true,
+    "voiceover": false,
+    "language": "English"
+  },
+  "categories": [
+    "IQ and Logic",
+    "Visual Challenges",
+    "Math and Number Puzzles",
+    "Mystery and Detective",
+    "Trivia and General Knowledge",
+    "Gaming and Pop Culture",
+    "GTA 6 Brain Teasers"
+  ],
+  "publishing": {
+    "automatic": true
+  }
+}
