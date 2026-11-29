@@ -1,0 +1,25 @@
+name: Gemini Connection Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  gemini-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Connect to Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          curl -sS -f \
+            "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent" \
+            -H "x-goog-api-key: $GEMINI_API_KEY" \
+            -H "Content-Type: application/json" \
+            -d '{
+              "contents": [{
+                "parts": [{
+                  "text": "Create one original visual brain teaser for BrainPause Daily. Give the question and correct answer briefly."
+                }]
+              }]
+            }' | jq -r '.candidates[0].content.parts[0].text'
+            
